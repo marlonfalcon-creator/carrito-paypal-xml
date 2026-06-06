@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE venta SYSTEM "venta.dtd">
+
+<venta>
+    <transaccion>PRUEBA001</transaccion>
+    <total>850.00</total>
+    <estado>COMPLETED</estado>
+
+    <productos>
+        <producto>
+            <id>1</id>
+            <cantidad>2</cantidad>
+        </producto>
+
+        <producto>
+            <id>2</id>
+            <cantidad>1</cantidad>
+        </producto>
+    </productos>
+</venta>

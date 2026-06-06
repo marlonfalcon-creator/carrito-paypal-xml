@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE productos SYSTEM "productos.dtd">
+
+<productos>
+
+  <producto id="P1">
+    <nombre>Laptop HP Pavillion</nombre>
+    <descripcion>Procesador Ryzen 5, 16GB RAM, 512GB SSD.</descripcion>
+    <precio>650.00</precio>
+    <stock>8</stock>
+    <imagen>https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=300</imagen>
+  </producto>
+
+  <producto id="P2">
+    <nombre>Audífonos Sony WH-1000XM4</nombre>
+    <descripcion>Cancelación de ruido activa inalámbricos.</descripcion>
+    <precio>250.00</precio>
+    <stock>7</stock>
+    <imagen>https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300</imagen>
+  </producto>
+
+  <producto id="P3">
+    <nombre>Mouse Logi MX Master 3S</nombre>
+    <descripcion>Mouse ergonómico inalámbrico de alta precisión.</descripcion>
+    <precio>100.00</precio>
+    <stock>7</stock>
+    <imagen>https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=300</imagen>
+  </producto>
+
+</productos>

@@ -1,0 +1,12 @@
+<!ELEMENT venta (transaccion,total,estado,productos)>
+
+<!ELEMENT transaccion (#PCDATA)>
+<!ELEMENT total (#PCDATA)>
+<!ELEMENT estado (#PCDATA)>
+
+<!ELEMENT productos (producto+)>
+
+<!ELEMENT producto (id,cantidad)>
+
+<!ELEMENT id (#PCDATA)>
+<!ELEMENT cantidad (#PCDATA)>
